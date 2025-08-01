@@ -1,0 +1,4 @@
+2025-07-30 05:48:45.865 [info] Extension host with pid 1775 started
+2025-07-30 05:48:46.270 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 05:48:46.471 [info] Extension host terminating: received terminate message from renderer
+2025-07-30 05:48:46.476 [info] Extension host with pid 1775 exiting with code 0

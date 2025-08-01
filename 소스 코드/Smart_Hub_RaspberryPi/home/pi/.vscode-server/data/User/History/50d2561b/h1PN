@@ -1,0 +1,11 @@
+CC=gcc
+SOURCES = main.c DB_connection.c device_management.c sensor_data_management.c control_log_management.c analysis_data_management.c
+OBJECTS = ${SOURCES:.c=.o}
+CFLAGS=-I /usr/include/mysql -Wall -g
+LDFLAGS=-lmysqlclient -g
+RM = rm -f
+OUT = Main
+$(OUT): $(OBJECTS)
+	$(CC) -o $(OUT) $(OBJECTS) $(LIBS) $(CFLAGS) $(LDFLAGS)
+clean:
+	$(RM) $(OUT) *.o

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개별 센서 모니터링 - Smart Hub Web</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">홈</a>
+        <a href="/devices.html">장치 목록 (개별 분석)</a>
+        <a href="/overall-analysis.html">전체 분석 보기</a>
+        <a href="/overall-monitor.html">실시간 센서 모니터링</a>
+    </nav>
+    
+    <h1 id="device-title">개별 센서 모니터링</h1> <h2>실시간 센서 값</h2>
+    <div id="individual-data-container">
+        <p>데이터 로딩 중...</p>
+    </div>
+
+    <h2>일별 센서 분석 요약</h2>
+    <div id="daily-analysis-container">
+        <p>분석 데이터 로딩 중...</p>
+        <table id="daily-summary-table">
+            <thead>
+                <tr>
+                    <th>센서 타입</th>
+                    <th>날짜</th>
+                    <th>최소값</th>
+                    <th>최대값</th>
+                    <th>평균값</th>
+                    <th>데이터 포인트 수</th>
+                    <th>최종 업데이트</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <div class="navigation-buttons">
+        <button onclick="history.back()">뒤로가기</button>
+        <button class="home-button" onclick="location.href='/'">홈으로</button>
+    </div>
+
+    <script src="/js/individual-monitor.js"></script>
+</body>
+</html>

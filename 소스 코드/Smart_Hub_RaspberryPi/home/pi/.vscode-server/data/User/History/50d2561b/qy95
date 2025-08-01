@@ -1,0 +1,18 @@
+SRCDIR = src
+INCDIR = include
+OBJDIR = obj
+BINDIR = bin
+
+CC=gcc
+
+SOURCES := $(wildcard $(SRCDIR)/*.c)
+OBJECTS := ${patsubst $(SRCDIR)/%.c, $(OBJDIR)/%.o, $(SOURCES)}
+CFLAGS = -I /usr/include/mysql -Wall -g
+LDFLAGS = -lmysqlclient -g
+RM = rm -f
+OUT = $(BINDIR)/smart_hub_server
+
+$(OUT): $(OBJECTS)
+	$(CC) -o $(OUT) $(OBJECTS) $(LIBS) $(CFLAGS) $(LDFLAGS)
+clean:
+	$(RM) $(OUT) *.o

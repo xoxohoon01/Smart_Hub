@@ -1,0 +1,18 @@
+2025-07-28 01:00:30.743 [info] 
+
+
+
+
+2025-07-28 01:00:30.819 [info] Extension host agent started.
+2025-07-28 01:00:31.137 [info] [<unknown>][cc4bcf29][ExtensionHostConnection] New connection established.
+2025-07-28 01:00:31.170 [info] [<unknown>][2894591f][ManagementConnection] New connection established.
+2025-07-28 01:00:31.919 [info] [<unknown>][cc4bcf29][ExtensionHostConnection] <1723> Launched Extension Host Process.
+2025-07-28 01:05:30.824 [info] New EH opened, aborting shutdown
+2025-07-28 05:11:05.040 [info] [<unknown>][2894591f][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-07-28 08:10:46.435 [info] [<unknown>][cc4bcf29][ExtensionHostConnection] <1723> Extension Host Process exited with code: 0, signal: null.
+2025-07-28 08:10:46.447 [info] Last EH closed, waiting before shutting down
+2025-07-28 08:10:46.472 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/server-main.js:184:1060)
+    at process.emit (node:events:530:35)
+2025-07-28 08:11:10.063 [info] [<unknown>][2894591f][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2025-07-28 08:15:46.451 [info] Last EH closed, shutting down

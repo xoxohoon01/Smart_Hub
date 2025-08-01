@@ -1,0 +1,9 @@
+2025-07-30 05:48:55.070 [info] Extension host with pid 1915 started
+2025-07-30 05:48:55.088 [info] Lock '/home/pi/.vscode-server/data/User/workspaceStorage/95b72ef7df11a0fc5b35485b3b29a401/vscode.lock': Lock acquired.
+2025-07-30 05:48:55.589 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-07-30 05:48:55.596 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 05:48:55.945 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-07-30 05:48:55.948 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-07-30 05:48:57.267 [info] Eager extensions activated
+2025-07-30 05:48:57.269 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 05:48:57.272 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'

@@ -1,0 +1,30 @@
+#include <unistd.h>
+#include <stdio.h>
+#include <pthread.h>
+int main(int arg, char *argv[])
+{
+    pthread_t t_id;
+    int thread_param=5;
+
+    if (pthread_create(&t_id, NULL, thread_main, (void*)&thread_param) != 0)
+    {
+        puts("pthread_create() error");
+        return -1;
+    }
+
+    sleep(10);
+    puts("end of main");
+    return 0;
+}
+
+void* thread_main(void *arg)
+{
+    int i;
+    int cnt = *((int*)arg); // void포인터인 arg를 int포인터형으로 형변환하고 해당 포인터의 값을 cnt에 저장함.
+    for (i = 0; i < cnt; i++)
+    {
+        sleep(1);
+        puts("running thread");
+    }
+    return NULL;
+}

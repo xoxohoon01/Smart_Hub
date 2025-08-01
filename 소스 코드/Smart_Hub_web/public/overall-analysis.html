@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전체 장치 데이터 (실시간 업데이트)</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">홈</a>
+        <a href="/devices.html">장치 목록 (개별 분석)</a>
+        <a href="/overall-analysis.html">전체 분석 보기</a>
+        <a href="/overall-monitor.html">실시간 센서 모니터링</a>
+    </nav>
+
+    <h1>전체 Device Daily Summary Data</h1>
+    <div id="loading-message">데이터를 로드 중입니다...</div>
+    <table id="data-table">
+        <thead>
+            <tr>
+                <th>장치 ID</th>
+                <th>센서 타입</th>
+                <th>분석 날짜</th>
+                <th>최소값</th>
+                <th>최대값</th>
+                <th>평균값</th>
+                <th>데이터 수</th>
+                <th>마지막 수정 날짜</th>
+            </tr>
+        </thead>
+        <tbody id="table-body">
+            </tbody>
+    </table>
+
+    <div class="navigation-buttons">
+        <button onclick="history.back()">뒤로가기</button>
+        <button class="home-button" onclick="location.href='/'">홈으로</button>
+    </div>
+
+    <script src="/js/overall-analysis.js" defer></script>
+</body>
+</html>

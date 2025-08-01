@@ -1,0 +1,6 @@
+Listening on 127.0.0.1:39677
+[2025-07-30 13:54:24] info Disposed of connection to running server.
+[2025-07-30 13:54:25] info Checking /home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/log.txt and /home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/pid.txt for a running server...
+[2025-07-30 13:54:25] info Starting server...
+[2025-07-30 13:54:36] info Server started
+[2025-07-30 16:52:23] info Disposed of connection to running server.

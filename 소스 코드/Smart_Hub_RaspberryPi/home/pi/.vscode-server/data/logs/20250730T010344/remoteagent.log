@@ -1,0 +1,101 @@
+2025-07-30 01:03:45.077 [info] 
+
+
+
+
+2025-07-30 01:03:45.154 [info] Extension host agent started.
+2025-07-30 01:03:45.488 [info] [<unknown>][896a9633][ExtensionHostConnection] New connection established.
+2025-07-30 01:03:45.520 [info] [<unknown>][2ad552c8][ManagementConnection] New connection established.
+2025-07-30 01:03:46.495 [info] [<unknown>][896a9633][ExtensionHostConnection] <1719> Launched Extension Host Process.
+2025-07-30 01:03:52.450 [error] CodeExpectedError: Could not find pty 4 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateIcon (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1889)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 01:03:52.461 [error] CodeExpectedError: Could not find pty 4 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateTitle (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 01:08:45.157 [info] New EH opened, aborting shutdown
+2025-07-30 03:15:16.788 [info] [<unknown>][2ad552c8][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-07-30 03:35:06.801 [info] [<unknown>][2ad552c8][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-07-30 03:35:06.810 [info] [<unknown>][896a9633][ExtensionHostConnection] The client has reconnected.
+2025-07-30 03:35:06.817 [info] [<unknown>][2ad552c8][ManagementConnection] The client has reconnected.
+2025-07-30 03:35:06.849 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/server-main.js:184:1060)
+    at process.emit (node:events:530:35)
+2025-07-30 03:35:07.910 [error] CodeExpectedError: Could not find pty 3 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateIcon (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1889)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 03:35:07.913 [error] CodeExpectedError: Could not find pty 3 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateTitle (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 03:35:07.915 [error] CodeExpectedError: Could not find pty 3 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateTitle (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 03:35:07.918 [error] CodeExpectedError: Could not find pty 3 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateTitle (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)

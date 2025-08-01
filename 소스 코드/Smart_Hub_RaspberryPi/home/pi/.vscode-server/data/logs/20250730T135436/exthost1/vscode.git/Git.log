@@ -1,0 +1,79 @@
+2025-07-30 13:55:19.021 [info] [main] Log level: Info
+2025-07-30 13:55:19.022 [info] [main] Validating found git in: "git"
+2025-07-30 13:55:19.022 [info] [main] Using git "2.39.5" from "git"
+2025-07-30 13:55:19.022 [info] [Model][doInitialScan] Initial repository scan started
+2025-07-30 13:55:19.022 [info] > git rev-parse --show-toplevel [12080ms]
+2025-07-30 13:55:19.022 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:19.033 [info] > git rev-parse --show-toplevel [159ms]
+2025-07-30 13:55:19.034 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.862 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 13:55:25.863 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.894 [info] > git rev-parse --show-toplevel [14ms]
+2025-07-30 13:55:25.894 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.919 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 13:55:25.919 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.939 [info] > git rev-parse --show-toplevel [7ms]
+2025-07-30 13:55:25.939 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.957 [info] > git rev-parse --show-toplevel [7ms]
+2025-07-30 13:55:25.958 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.977 [info] > git rev-parse --show-toplevel [7ms]
+2025-07-30 13:55:25.977 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:25.995 [info] > git rev-parse --show-toplevel [7ms]
+2025-07-30 13:55:25.995 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.015 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 13:55:26.015 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.032 [info] > git rev-parse --show-toplevel [5ms]
+2025-07-30 13:55:26.032 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.055 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 13:55:26.055 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.073 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 13:55:26.073 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.087 [info] > git rev-parse --show-toplevel [5ms]
+2025-07-30 13:55:26.088 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.101 [info] > git rev-parse --show-toplevel [5ms]
+2025-07-30 13:55:26.101 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.123 [info] > git rev-parse --show-toplevel [12ms]
+2025-07-30 13:55:26.143 [info] > git rev-parse --git-dir --git-common-dir [5ms]
+2025-07-30 13:55:26.265 [info] [Model][openRepository] Opened repository (path): /home/pi/WiringPi
+2025-07-30 13:55:26.265 [info] [Model][openRepository] Opened repository (real path): /home/pi/WiringPi
+2025-07-30 13:55:26.334 [info] > git rev-parse --show-toplevel [38ms]
+2025-07-30 13:55:26.334 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.337 [info] > git config --get commit.template [49ms]
+2025-07-30 13:55:26.366 [info] > git rev-parse --show-toplevel [21ms]
+2025-07-30 13:55:26.366 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.381 [info] > git rev-parse --show-toplevel [6ms]
+2025-07-30 13:55:26.381 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.394 [info] > git rev-parse --show-toplevel [5ms]
+2025-07-30 13:55:26.394 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 13:55:26.413 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-07-30 13:55:26.427 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [68ms]
+2025-07-30 13:55:26.438 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/pi/WiringPi/.git/refs/remotes/origin/master'
+2025-07-30 13:55:26.443 [info] > git rev-parse refs/remotes/origin/master [6ms]
+2025-07-30 13:55:26.512 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2025-07-30 13:55:26.787 [info] > git status -z -uall [327ms]
+2025-07-30 13:55:27.126 [info] > git check-ignore -v -z --stdin [22ms]
+2025-07-30 13:55:27.131 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [50ms]
+2025-07-30 13:55:27.153 [info] > git config --get commit.template [34ms]
+2025-07-30 13:55:27.159 [info] > git config --get --local branch.master.vscode-merge-base [12ms]
+2025-07-30 13:55:27.198 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [18ms]
+2025-07-30 13:55:27.199 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [29ms]
+2025-07-30 13:55:27.246 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/pi/WiringPi/.git/refs/remotes/origin/master'
+2025-07-30 13:55:27.251 [info] > git rev-parse refs/remotes/origin/master [5ms]
+2025-07-30 13:55:27.272 [info] > git merge-base refs/heads/master refs/remotes/origin/master [58ms]
+2025-07-30 13:55:27.310 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2025-07-30 13:55:27.315 [info] > git diff --name-status -z --diff-filter=ADMR b2af17eea92238fa99dae5bf174b3cdf81b78656...refs/remotes/origin/master [30ms]
+2025-07-30 13:55:27.379 [info] > git status -z -uall [120ms]
+2025-07-30 13:59:37.228 [info] > git rev-parse --show-toplevel [6ms]
+2025-07-30 13:59:37.229 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 14:00:31.040 [info] > git rev-parse --show-toplevel [9ms]
+2025-07-30 14:00:31.041 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 14:01:48.474 [info] > git rev-parse --show-toplevel [9ms]
+2025-07-30 14:01:48.475 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 14:02:12.347 [info] > git rev-parse --show-toplevel [16ms]
+2025-07-30 14:02:12.348 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 14:02:13.641 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 14:02:13.641 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 14:12:22.843 [info] > git rev-parse --show-toplevel [8ms]
+2025-07-30 14:12:22.843 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-30 16:52:21.076 [info] > git rev-parse --show-toplevel [16ms]
+2025-07-30 16:52:21.076 [info] fatal: not a git repository (or any of the parent directories): .git

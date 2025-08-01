@@ -1,0 +1,19 @@
+2025-07-30 13:54:40.724 [info] 
+
+
+
+
+2025-07-30 13:54:41.514 [info] Extension host agent started.
+2025-07-30 13:54:41.937 [info] [<unknown>][acc65469][ManagementConnection] New connection established.
+2025-07-30 13:54:41.955 [info] [<unknown>][a6e58dc3][ExtensionHostConnection] New connection established.
+2025-07-30 13:54:43.103 [info] [<unknown>][a6e58dc3][ExtensionHostConnection] <1694> Launched Extension Host Process.
+2025-07-30 13:54:52.932 [error] No ptyHost response to createProcess after 5 seconds
+2025-07-30 13:54:53.618 [error] No ptyHost response to createProcess after 5 seconds
+2025-07-30 13:54:53.620 [error] No ptyHost response to createProcess after 5 seconds
+2025-07-30 13:54:53.621 [error] No ptyHost response to createProcess after 5 seconds
+2025-07-30 13:55:28.378 [error] [File Watcher ('parcel')] Unexpected error: inotify_add_watch on '/home/pi/.vscode-server/data/logs/20250723T030607/exthost1' failed: No such file or directory (EUNKNOWN) (path: /home/pi)
+2025-07-30 13:55:28.382 [error] [File Watcher (universal)] inotify_add_watch on '/home/pi/.vscode-server/data/logs/20250723T030607/exthost1' failed: No such file or directory
+2025-07-30 13:59:41.519 [info] New EH opened, aborting shutdown
+2025-07-30 16:52:22.650 [info] [<unknown>][acc65469][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-30 16:52:22.848 [info] [<unknown>][a6e58dc3][ExtensionHostConnection] <1694> Extension Host Process exited with code: 0, signal: null.
+2025-07-30 16:52:22.850 [info] Last EH closed, waiting before shutting down

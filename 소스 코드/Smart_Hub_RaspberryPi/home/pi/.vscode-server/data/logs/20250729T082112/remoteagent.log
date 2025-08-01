@@ -1,0 +1,10 @@
+2025-07-29 08:21:13.133 [info] 
+
+
+
+
+2025-07-29 08:21:13.210 [info] Extension host agent started.
+2025-07-29 08:21:13.533 [info] [<unknown>][0b80aa3d][ManagementConnection] New connection established.
+2025-07-29 08:21:13.548 [info] [<unknown>][e6c5900b][ExtensionHostConnection] New connection established.
+2025-07-29 08:21:14.611 [info] [<unknown>][e6c5900b][ExtensionHostConnection] <1823> Launched Extension Host Process.
+2025-07-29 08:26:13.216 [info] New EH opened, aborting shutdown

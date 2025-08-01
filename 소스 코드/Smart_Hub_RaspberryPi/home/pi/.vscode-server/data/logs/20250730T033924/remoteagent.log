@@ -1,0 +1,42 @@
+2025-07-30 03:39:46.814 [info] 
+
+
+
+
+2025-07-30 03:39:46.891 [info] Extension host agent started.
+2025-07-30 03:39:47.213 [info] [<unknown>][e9d88409][ManagementConnection] New connection established.
+2025-07-30 03:39:47.228 [info] [<unknown>][70fef412][ExtensionHostConnection] New connection established.
+2025-07-30 03:39:48.217 [info] [<unknown>][70fef412][ExtensionHostConnection] <1549> Launched Extension Host Process.
+2025-07-30 03:39:53.929 [error] CodeExpectedError: Could not find pty 4 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateIcon (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1889)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 03:39:53.992 [error] CodeExpectedError: Could not find pty 4 on pty host
+    at I.W (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6444)
+    at I.updateTitle (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at R.s.<computed> (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2938)
+    at Object.call (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at gl.s (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81498)
+    at gl.q (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81021)
+    at ps.value (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80423)
+    at E.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at E.fire (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/pi/.vscode-server/cli/servers/Stable-c306e94f98122556ca081f527b466015e1bc37b0/server/out/vs/platform/terminal/node/ptyHostMain.js:24:30107)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:949:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+2025-07-30 03:44:46.894 [info] New EH opened, aborting shutdown
+2025-07-30 05:05:18.876 [info] [<unknown>][e9d88409][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-30 05:05:19.041 [info] [<unknown>][70fef412][ExtensionHostConnection] <1549> Extension Host Process exited with code: 0, signal: null.
+2025-07-30 05:05:19.043 [info] Last EH closed, waiting before shutting down
+2025-07-30 05:10:19.051 [info] Last EH closed, shutting down

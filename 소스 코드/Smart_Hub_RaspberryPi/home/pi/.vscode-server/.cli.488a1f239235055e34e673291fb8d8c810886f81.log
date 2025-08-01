@@ -1,0 +1,6 @@
+Listening on 127.0.0.1:41435
+[2025-07-31 12:32:28] info Disposed of connection to running server.
+[2025-07-31 12:32:29] info Checking /home/pi/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/log.txt and /home/pi/.vscode-server/cli/servers/Stable-488a1f239235055e34e673291fb8d8c810886f81/pid.txt for a running server...
+[2025-07-31 12:32:32] info Downloading Visual Studio Code server -> /tmp/.tmpq92Tvu/vscode-server-linux-armhf.tar.gz
+[2025-07-31 12:34:47] info Starting server...
+[2025-07-31 12:34:48] info Server started
